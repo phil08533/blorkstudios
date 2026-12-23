@@ -4,561 +4,151 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Art of War: Setting Sun | Blork Studios</title>
-  <meta name="description" content="Art of War: Setting Sun is a retro sci-fi FPS space MMO from Blork Studios. Fight, fly your own ship between 17 worlds, pick the badge or the black market, and get dragged into the weirdest quests in the galaxy.">
+  <meta name="description" content="A first-person sci-fi adventure for PC and Android. Fly your own ship between 17 worlds, fight bosses the size of buildings, and get into weird trouble.">
   <meta property="og:title" content="Art of War: Setting Sun | Blork Studios">
-  <meta property="og:description" content="Wake up with a robot in your head. Steal back the sky. A retro sci-fi FPS space MMO across 17 worlds.">
-  <meta property="og:image" content="images/game/hero-giant.jpg">
-  <meta name="theme-color" content="#080a0f">
+  <meta property="og:description" content="A first-person sci-fi adventure for PC and Android. Fly your own ship between 17 worlds, fight bosses the size of buildings, and get into weird trouble.">
+  <meta property="og:image" content="https://blorkstudios.com/images/site/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#190c14">
   <link rel="icon" type="image/png" href="images/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@600;800;900&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
-  <script defer src="js/main.js"></script>
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  <div class="crt-overlay" aria-hidden="true"></div>
-
-  <!-- Header & Navigation -->
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="identity" href="index.html">
-        <img src="images/blork-logo.png" alt="Blork Studios Mascot">
-        <div class="identity-text">
-          <span>BLORK</span>
-          <small>STUDIOS</small>
-        </div>
-      </a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <nav>
-        <a class="active" href="#top">The Game</a>
-        <a href="#what-you-do">What You Do</a>
-        <a href="#worlds">Worlds</a>
-        <a href="#screenshots">Screenshots</a>
-        <a href="#studio">Studio</a>
-        <a href="#where-to-play" class="nav-cta">Play &amp; Follow</a>
-      </nav>
-    </div>
+  <header>
+    <a class="home" href="index.html"><img src="images/site/logo.webp" alt="Blork Studios home" width="480" height="451"></a>
+    <a class="hide" href="#bosses">Bosses</a>
+    <a href="#worlds">Worlds</a>
+    <a href="#studio">Studio</a>
+    <a class="btn" href="#follow">Play</a>
   </header>
 
-  <main id="top">
-    <!-- HERO: the game first -->
-    <section class="game-hero">
-      <div class="game-hero-bg" aria-hidden="true"></div>
-      <div class="wrap game-hero-content">
-        <p class="eyebrow">(•) A RETRO SCI-FI FPS SPACE MMO • IN ACTIVE DEVELOPMENT</p>
-        <h1>ART OF WAR:<br><em>SETTING SUN</em></h1>
-        <p class="game-hero-hook">
-          You wake up in apartment 1C with a robot head wired into your brain.
-          A warlord is putting out the lights on 17 worlds.
-          You have a busted old transport, a blaster, and absolutely no plan.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://blork-studios.itch.io/art-of-war-setting-sun" target="_blank" rel="noopener">FOLLOW ON ITCH.IO ↗</a>
-          <a class="btn btn-secondary" href="#what-you-do">SEE WHAT YOU CAN DO ↓</a>
+  <main>
+    <section class="band hero">
+      <h1>Art of War <span>Setting Sun</span></h1>
+      <p>You wake up with a robot in your head. A warlord is putting out the lights on 17 worlds. You have a blaster, a beat-up ship and no plan.</p>
+      <div><a class="btn" href="https://blork-studios.itch.io/art-of-war-setting-sun">Play the early build</a></div>
+    </section>
+
+    <section class="band" id="bosses">
+      <h2>Fight things the size of buildings</h2>
+      <p class="lead">Every world saves something huge for last.</p>
+      <figure class="big">
+        <img src="images/site/red-strider.webp" alt="A giant red war robot walking through fire under a red sky" width="1280" height="720" loading="lazy">
+        <figcaption><b>The Red Strider</b>35 metres of war machine, dropped right in front of you.</figcaption>
+      </figure>
+      <div class="three">
+      <figure>
+        <img src="images/site/frost-king.webp" alt="A giant king of ice standing on a snowy peak" width="1280" height="720" loading="lazy">
+        <figcaption><b>The Frost King</b>His throne is a mountain. He’s about to stand up.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/site/matriarch.webp" alt="A huge red worm arching out of the desert" width="1280" height="720" loading="lazy">
+        <figcaption><b>The Gut Worm Matriarch</b>58 metres of worm under the dunes of Mezar.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/site/overseer.webp" alt="A black tower with cannons under a red sky" width="1280" height="720" loading="lazy">
+        <figcaption><b>The Overseer</b>A skyscraper with guns, on tank treads.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/site/greater-maw.webp" alt="A giant tentacled eye facing a small yellow ship in space" width="1280" height="720" loading="lazy">
+        <figcaption><b>The Greater Maw</b>Past the edge of the map, it opens its eye.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/site/vask.webp" alt="A gunfight across a pit of lava inside a volcano" width="1280" height="720" loading="lazy">
+        <figcaption><b>Commander Vask</b>A lava pit, and nowhere cool to stand.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/site/rocket-rex.webp" alt="A robot dinosaur with rocket arms on its launch tower" width="1280" height="720" loading="lazy">
+        <figcaption><b>Rocket Rex</b>Star of the sky show at the Moon’s theme park.</figcaption>
+      </figure>
+      </div>
+    </section>
+
+    <section class="band plum" id="worlds">
+      <h2>17 worlds to land on</h2>
+      <p class="lead">Each one has its own towns, people, monsters and secrets.</p>
+      <div class="three">
+      <figure>
+        <img src="images/site/new-jamestown.webp" alt="Six armoured players standing in a town street" width="1280" height="720" loading="lazy">
+        <figcaption><b>New Jamestown</b>Earth’s walled capital, and home.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/site/port-kelp.webp" alt="A wooden dock town at sunset with a ship parked on the deck" width="1280" height="720" loading="lazy">
+        <figcaption><b>Port Kelp</b>A crooked town on stilts over Ocean World.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/site/bug-city.webp" alt="A market hall under a glowing honeycomb roof" width="1280" height="720" loading="lazy">
+        <figcaption><b>Bug City</b>Shop under an amber wax roof on Mezar.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/site/canopy.webp" alt="A rope bridge leading to a village in a giant tree in the snow" width="1280" height="720" loading="lazy">
+        <figcaption><b>Canopy Village</b>Rope bridges round Capitone’s Giant Tree.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/site/robot-city.webp" alt="A street of neon shops at dusk" width="1280" height="720" loading="lazy">
+        <figcaption><b>Robot City</b>The free robots run Spark Street.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/site/velocity.webp" alt="A neon street in the rain at night" width="1280" height="720" loading="lazy">
+        <figcaption><b>Velocity</b>Neon, rain and very fast cars.</figcaption>
+      </figure>
+      </div>
+    </section>
+
+    <section class="band" id="life">
+      <h2>Live there, too</h2>
+      <div class="two">
+      <figure>
+        <img src="images/site/ship.webp" alt="The yellow ship landing on a glowing pad" width="1280" height="720" loading="lazy">
+        <figcaption><b>Your ship is your house</b>Take off, fly to the next planet, and land it yourself. Then add a gun range, a fish tank or a very illegal lab.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/site/night-desk.webp" alt="Marshal Rook and Sergeant Merriweather behind the night desk" width="1280" height="720" loading="lazy">
+        <figcaption><b>Pick the badge or the black market</b>Marshals hunt bounties and fill the cells. Outlaws cook, deal and take over planets. You can’t be both.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/site/harold.webp" alt="A giant pink squid holding a red umbrella under a wooden bridge" width="1280" height="720" loading="lazy">
+        <figcaption><b>Get into weird trouble</b>Serve the king of a dumpster. Testify in court. Crash a wedding. This is Harold. He’s harmless.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/site/mp3.webp" alt="A pocket MP3 player held up in a bar" width="1280" height="720" loading="lazy">
+        <figcaption><b>Collect the galaxy’s music</b>Collect music from around the galaxy and play it back on your MP3 as you discover it.</figcaption>
+      </figure>
+      </div>
+    </section>
+
+    <section class="band sun" id="studio">
+      <div class="studio">
+        <img src="images/site/logo-dark.webp" alt="Blork Studios octopus" width="480" height="451" loading="lazy">
+        <div>
+          <h2>It started in a high school notebook</h2>
+          <p>Phil and his buddy Caleb drew the guns, bugs, planets and bosses in the margins of their class notebooks. Now Blork Studios, a one-person studio run by Philip Gonzales, is turning every page into a real game.</p>
         </div>
-        <ul class="hero-stats">
-          <li><strong>17</strong><span>worlds to land on</span></li>
-          <li><strong>66+</strong><span>creatures &amp; bots</span></li>
-          <li><strong>1</strong><span>ship that's your home</span></li>
-          <li><strong>4</strong><span>Masters to train under</span></li>
+      </div>
+    </section>
+
+    <section class="band" id="follow">
+      <div class="follow">
+        <div>
+          <h2>Play it early</h2>
+          <p class="lead">The game is still being built, so expect bugs. The early build and the devlog are on itch.io.</p>
+          <a class="btn" href="https://blork-studios.itch.io/art-of-war-setting-sun">Go to itch.io</a>
+        </div>
+        <ul class="links">
+          <li>Steam <span>Coming soon</span></li>
+          <li>Google Play <span>Coming soon</span></li>
+          <li>Email and press <a href="mailto:blorkstudios@gmail.com">blorkstudios@gmail.com</a></li>
+          <li>X <a href="https://x.com/blork">@blork</a></li>
+          <li>Facebook <a href="https://www.facebook.com/people/Blork-Studio">Blork Studio</a></li>
         </ul>
-      </div>
-    </section>
-
-    <!-- Origin strip -->
-    <section class="origin-strip">
-      <div class="wrap origin-inner">
-        <p class="eyebrow">WHERE IT CAME FROM</p>
-        <p class="origin-text">
-          Every gun, alien, planet and boss started as a doodle in two high school notebooks.
-          Now those notebooks are a game you can play.
-        </p>
-      </div>
-    </section>
-
-    <!-- WHAT YOU DO -->
-    <section class="section-padding wrap" id="what-you-do">
-      <div class="section-header">
-        <div>
-          <p class="eyebrow">01 / WHAT YOU DO</p>
-          <h2>FIGHT. FLY.<br><em>GET WEIRD.</em></h2>
-        </div>
-        <p>
-          Think RuneScape's progression, Skyrim's wandering and Destiny's gunplay, rendered like a lost PS1 disc.
-          Every shot below is straight out of the current build.
-        </p>
-      </div>
-
-      <!-- 1. Fight -->
-      <article class="feature-row">
-        <div class="feature-media">
-          <img class="feature-main" src="images/game/fight-brawler-slam.jpg" alt="An alien brawler raises his club while a red ground-slam circle spreads under him" loading="lazy">
-          <div class="feature-thumbs">
-            <img src="images/game/fight-gunner-charge.jpg" alt="A gunner charging a red blast lane down the road" loading="lazy">
-            <img src="images/game/fight-mech-cockpit.jpg" alt="Twin miniguns firing from inside a battle mech" loading="lazy">
-          </div>
-        </div>
-        <div class="feature-copy">
-          <span class="feature-num">01 / FIGHT</span>
-          <h3>Read the red. Or eat it.</h3>
-          <p>
-            Enemies telegraph everything. Gunners paint a lane before the blast, brawlers light up the ground before the slam,
-            and beast packs circle while one pounces. Dodge, punish, and loot a weapon ladder that runs from Lvl 1 blaster to Lvl 100 heavy.
-          </p>
-          <p>
-            When on foot isn't enough, pull a Battle Car, Tank or Mech out of Fort Ironrock and hold the trigger.
-          </p>
-          <div class="feature-pill-list">
-            <span class="feature-pill">Blasters to laser swords</span>
-            <span class="feature-pill">Wizard staffs</span>
-            <span class="feature-pill">Battle mechs</span>
-            <span class="feature-pill">Boss intros</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- 2. Fly -->
-      <article class="feature-row flip">
-        <div class="feature-media">
-          <img class="feature-main" src="images/game/fly-cockpit-earth.jpg" alt="Cockpit view of the Setting Sun with Earth filling the windshield" loading="lazy">
-          <div class="feature-thumbs">
-            <img src="images/game/fly-landing.jpg" alt="The ship hovering over a glowing landing pad with thrusters firing" loading="lazy">
-            <img src="images/game/fly-ocean-pad.jpg" alt="The ship parked on a lit pad on an Ocean World island at night" loading="lazy">
-          </div>
-        </div>
-        <div class="feature-copy">
-          <span class="feature-num">02 / FLY</span>
-          <h3>Your ship is your house.</h3>
-          <p>
-            The <em>Setting Sun</em> is a battered transport you live in. Walk to the helm, take off through the atmosphere,
-            flip to cockpit view, scan the star charts and set her down on a landing pad on the next world.
-          </p>
-          <p>
-            Dogfight raiders, dock with pirate ships and clear them room by room, then go home and add a gun range, a fish tank or a very illegal lab.
-          </p>
-          <div class="feature-pill-list">
-            <span class="feature-pill">Takeoff &amp; landing</span>
-            <span class="feature-pill">Cockpit view</span>
-            <span class="feature-pill">Ship boarding</span>
-            <span class="feature-pill">Rooms you build</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- 3. Arena -->
-      <article class="feature-row">
-        <div class="feature-media">
-          <img class="feature-main" src="images/game/arena-crowd.jpg" alt="Walking out of the tunnel into Arena Prime with a packed crowd in the stands" loading="lazy">
-          <div class="feature-thumbs">
-            <img src="images/game/arena-stadium-front.jpg" alt="The front of the Arena Prime stadium" loading="lazy">
-            <img src="images/game/arena-from-above.jpg" alt="Arena Prime from the air" loading="lazy">
-          </div>
-        </div>
-        <div class="feature-copy">
-          <span class="feature-num">03 / ARENA PRIME</span>
-          <h3>Thousands watching. No pressure.</h3>
-          <p>
-            Grab a snack at the food stalls, walk out of the tunnel and fight wave after wave while the stadium gets louder.
-            Bet on bouts, take on bosses, or go head to head with other players.
-          </p>
-          <div class="feature-pill-list">
-            <span class="feature-pill">PvE waves</span>
-            <span class="feature-pill">PvP</span>
-            <span class="feature-pill">Betting</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- 4. Badge or black market -->
-      <article class="feature-row flip">
-        <div class="feature-media">
-          <img class="feature-main" src="images/game/outlaw-npcs.jpg" alt="Townsfolk at night using pills, a vape, a bong and an inhaler" loading="lazy">
-          <div class="feature-thumbs">
-            <img src="images/game/outlaw-boutique.jpg" alt="Melting ingredients into a bowl at the Boutique bench" loading="lazy">
-            <img src="images/game/outlaw-cell.jpg" alt="A holding cell and the evidence locker in the Marshal office" loading="lazy">
-          </div>
-        </div>
-        <div class="feature-copy">
-          <span class="feature-num">04 / CHOOSE A SIDE</span>
-          <h3>The badge, or the black market.</h3>
-          <p>
-            <strong>Marshals</strong> work for Marshal Rook: bounties, busts, holding cells and an evidence locker full of other people's stash.
-          </p>
-          <p>
-            <strong>Outlaws</strong> build a lab on the ship, cook their own product, hire crew, run street dealers and keep one eye on their heat.
-            You can't do both. Choose carefully.
-          </p>
-          <div class="faction-mini">
-            <span class="faction-chip law">LAW • ZERO TOLERANCE</span>
-            <span class="faction-chip outlaw">OUTLAW • HEAT &amp; RISK</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- Boss fights -->
-      <div class="boss-block">
-        <div class="weird-head">
-          <span class="feature-num">05 / BOSS FIGHTS</span>
-          <h3>Every world saves something <em>huge</em> for last.</h3>
-          <p>Each boss gets its own intro, its own music and its own way of trying to kill you.</p>
-        </div>
-        <div class="boss-grid">
-          <figure class="boss-card">
-            <img src="images/game/boss-greater-maw.jpg" alt="The Greater Maw, a giant tentacled eye in deep space, opening its eye in front of the player's ship" loading="lazy">
-            <figcaption><span>VECTOR • FINAL BOSS</span><strong>The Greater Maw</strong>Past the edge of the map, it opens its eye. Bring the whole squadron.</figcaption>
-          </figure>
-          <figure class="boss-card">
-            <img style="object-position: 28% center;" src="images/game/boss-vask.jpg" alt="Fighting Commander Vask across the lava pit in the Volcano Forge" loading="lazy">
-            <figcaption><span>CAPITONE • THE VOLCANO FORGE</span><strong>Commander Vask</strong>A lava pit, a Drome commander, and nowhere cool to stand.</figcaption>
-          </figure>
-          <figure class="boss-card">
-            <img src="images/game/boss-rocket-rex.jpg" alt="Rocket Rex on his launch tower at Lunaland before blasting off" loading="lazy">
-            <figcaption><span>THE MOON • LUNALAND</span><strong>Rocket Rex</strong>Star of the sky show. Watch the rings. He never misses twice.</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <!-- 6. The weird stuff -->
-      <div class="weird-block">
-        <div class="weird-head">
-          <span class="feature-num">06 / THE WEIRD STUFF</span>
-          <h3>The quests are where it gets <em>strange</em>.</h3>
-          <p>Somewhere between the warlord and the final boss, you'll do all of this.</p>
-        </div>
-        <div class="weird-grid">
-          <figure class="weird-card big">
-            <img src="images/game/weird-hot-goss.jpg" alt="Hot Goss news broadcast: Flerk Nerk wins Arena Prime's Got Pipes" loading="lazy">
-            <figcaption><strong>I Got Pipes</strong>Coach a washed-up singer back to the top of Arena Prime's talent show.</figcaption>
-          </figure>
-          <figure class="weird-card">
-            <img src="images/game/weird-king-blorbo.jpg" alt="King Blorbo, a tiny crowned emperor, standing in a dumpster" loading="lazy">
-            <figcaption><strong>The King of Nothing</strong>Serve the emperor of a dumpster in Zone 7.</figcaption>
-          </figure>
-          <figure class="weird-card">
-            <img src="images/game/weird-wedding.jpg" alt="A pink chapel wedding about to go wrong" loading="lazy">
-            <figcaption><strong>The Wedding</strong>Speak now, or forever hold your peace. Somebody won't.</figcaption>
-          </figure>
-          <figure class="weird-card">
-            <img src="images/game/weird-flerk-court.jpg" alt="Courtroom title card: The People v. Flerk Nerk" loading="lazy">
-            <figcaption><strong>The People v. Flerk Nerk</strong>Take the stand in a real courtroom trial.</figcaption>
-          </figure>
-          <figure class="weird-card">
-            <img src="images/game/weird-hydrans.jpg" alt="A crowd of jellyfish-like Hydrans cheering THANK YOU" loading="lazy">
-            <figcaption><strong>The Time Portal</strong>Eleven million Hydrans cheer at once. It sounds like a kettle.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- OFF THE CLOCK -->
-    <section class="section-padding wrap offclock">
-      <div class="section-header">
-        <div>
-          <p class="eyebrow">02 / OFF THE CLOCK</p>
-          <h2>WHEN YOU'RE NOT<br><em>SAVING THE GALAXY.</em></h2>
-        </div>
-        <p>Fish ten kinds of alien fish, race hover cars on Velocity, lose your credits at the slots, dance at the Starlight Lounge, date the regulars, decorate your ship.</p>
-      </div>
-      <article class="feature-row mp3-row">
-        <div class="feature-media">
-          <img class="feature-main" src="images/game/mp3-player.jpg" alt="The pocket MP3 player held up in Grub's Bar, tuned to Nebula 88.8" loading="lazy">
-        </div>
-        <div class="feature-copy">
-          <span class="feature-num">YOUR POCKET MP3</span>
-          <h3>Collect the galaxy's music.</h3>
-          <p>
-            Collect music from around the galaxy and play it back on your MP3 as you discover it.
-            Every song you hear in a bar, a club or a boss fight gets added to your player, and Nebula 88.8 has radio shows about the places you've been.
-          </p>
-          <div class="feature-pill-list">
-            <span class="feature-pill">Songs you discover</span>
-            <span class="feature-pill">Favourites</span>
-            <span class="feature-pill">Nebula 88.8 radio</span>
-          </div>
-        </div>
-      </article>
-      <div class="tile-row">
-        <figure class="tile"><img src="images/game/life-arcade.jpg" alt="Kids playing at the neon arcade" loading="lazy"><figcaption>The Neon Arcade</figcaption></figure>
-        <figure class="tile"><img src="images/game/life-casino.jpg" alt="Rows of slot machines at the casino" loading="lazy"><figcaption>The Lucky Asteroid</figcaption></figure>
-        <figure class="tile"><img src="images/game/life-bike.jpg" alt="A speed bike parked on the dirt" loading="lazy"><figcaption>Speed bikes</figcaption></figure>
-        <figure class="tile"><img src="images/screenshots/07-fishing-fern-pond.png" alt="Fishing at Fern Pond with the Frost Rod" loading="lazy"><figcaption>Alien fishing</figcaption></figure>
-      </div>
-    </section>
-
-    <!-- WORLDS -->
-    <section class="section-padding wrap" id="worlds">
-      <div class="section-header">
-        <div>
-          <p class="eyebrow">03 / THE GALAXY</p>
-          <h2>17 WORLDS.<br><em>ONE SHARED SKY.</em></h2>
-        </div>
-        <p>Every world has its own people, quests, monsters, music and secrets, and other players are out there with you.</p>
-      </div>
-
-      <div class="worlds-showcase">
-        <figure class="world-shot big">
-          <img src="images/game/world-floating-city-night.jpg" alt="The Floating City towers lit up at night in Earth Sky" loading="lazy">
-          <figcaption><span>EARTH SKY</span>The Floating City</figcaption>
-        </figure>
-        <figure class="world-shot">
-          <img src="images/game/world-zeltac-plaza.jpg" alt="The neon Plaza mall inside the Zeltac city ship" loading="lazy">
-          <figcaption><span>THE ZELTAC</span>A city that flies</figcaption>
-        </figure>
-        <figure class="world-shot">
-          <img src="images/game/world-waterfall.jpg" alt="A floating island with a waterfall pouring off its edge" loading="lazy">
-          <figcaption><span>EARTH SKY</span>Drifting islands</figcaption>
-        </figure>
-        <figure class="world-shot">
-          <img src="images/game/world-capitone-snow.jpg" alt="Snowy frozen plains on Capitone at dusk" loading="lazy">
-          <figcaption><span>CAPITONE</span>The Frozen Plains</figcaption>
-        </figure>
-        <figure class="world-shot">
-          <img src="images/game/world-wrist-map.jpg" alt="A holographic galaxy map projected from the player's wrist" loading="lazy">
-          <figcaption><span>YOUR WRIST</span>The galaxy map</figcaption>
-        </figure>
-      </div>
-
-      <div class="worlds-grid compact">
-        <div class="world-card"><span class="world-num">EARTH</span><h3>New Jamestown</h3><p>Walled capital, the Roxy cinema, Cookie's Diner and your apartment.</p></div>
-        <div class="world-card"><span class="world-num">MEZAR</span><h3>Bug City</h3><p>Honey-amber desert, beehive towers and a PvP sand dome.</p></div>
-        <div class="world-card"><span class="world-num">CAPITONE</span><h3>Frozen forests</h3><p>Mountain of the Lost and the Volcano Forge dungeon.</p></div>
-        <div class="world-card"><span class="world-num">ROBOT CITY</span><h3>Tower of Death</h3><p>Neon wastes and Ada-9's synth resistance.</p></div>
-        <div class="world-card"><span class="world-num">OCEAN WORLD</span><h3>Bubble City</h3><p>Port Kelp piers, underwater domes and the Leviathan.</p></div>
-        <div class="world-card"><span class="world-num">VELOCITY</span><h3>Storm racing</h3><p>Hover cars under rainbow lightning.</p></div>
-        <div class="world-card"><span class="world-num">THE MOON</span><h3>Lunaland</h3><p>A haunted amusement park and Rocket Rex's sky show.</p></div>
-        <div class="world-card"><span class="world-num">VECTOR</span><h3>The Greater Maw</h3><p>Past the edge of the map, something opens its eye.</p></div>
-      </div>
-    </section>
-
-    <!-- SCREENSHOTS -->
-    <section class="section-padding wrap" id="screenshots">
-      <div class="section-header">
-        <div>
-          <p class="eyebrow">04 / SCREENSHOTS</p>
-          <h2>STRAIGHT FROM<br><em>THE BUILD.</em></h2>
-        </div>
-        <p>No mockups. Tap any shot to see it full size.</p>
-      </div>
-
-      <div class="gallery-filter">
-        <button class="filter-btn active" data-category="all">All</button>
-        <button class="filter-btn" data-category="combat">Combat</button>
-        <button class="filter-btn" data-category="space">Ships &amp; Space</button>
-        <button class="filter-btn" data-category="worlds">Worlds</button>
-        <button class="filter-btn" data-category="weird">Quests &amp; Weirdness</button>
-      </div>
-
-      <div class="gallery-grid">
-        <div class="gallery-item wide" data-category="combat">
-          <img src="images/game/fight-beast-pack.jpg" alt="A pack of beasts circling while one pounces" loading="lazy">
-          <div class="gallery-caption">EARTH OUTSKIRTS <span>The pack waits while one pounces</span></div>
-        </div>
-        <div class="gallery-item" data-category="combat">
-          <img src="images/game/fight-car-mech.jpg" alt="Battle Car and Battle Mech at Fort Ironrock" loading="lazy">
-          <div class="gallery-caption">FORT IRONROCK <span>Battle Car and Battle Mech</span></div>
-        </div>
-        <div class="gallery-item" data-category="space">
-          <img src="images/game/fly-ship-earth.jpg" alt="The Setting Sun flying past Earth" loading="lazy">
-          <div class="gallery-caption">OPEN SPACE <span>The Setting Sun over Earth</span></div>
-        </div>
-        <div class="gallery-item wide" data-category="worlds">
-          <img src="images/game/world-sky-airbase.jpg" alt="Air Base One on a floating island" loading="lazy">
-          <div class="gallery-caption">EARTH SKY <span>Air Base One</span></div>
-        </div>
-        <div class="gallery-item" data-category="weird">
-          <img src="images/game/weird-emerald-buzzer.jpg" alt="The Arena Prime's Got Pipes stage" loading="lazy">
-          <div class="gallery-caption">I GOT PIPES <span>The emerald buzzer</span></div>
-        </div>
-        <div class="gallery-item wide" data-category="space">
-          <img src="images/screenshots/02-cockpit-star-charts.png" alt="Cockpit view scanning Ocean World with the star charts" loading="lazy">
-          <div class="gallery-caption">COCKPIT VIEW <span>Scanning the star charts</span></div>
-        </div>
-        <div class="gallery-item" data-category="combat">
-          <img src="images/screenshots/01-mezar-spore-bloat.png" alt="Fighting Spore Bloats on Mezar" loading="lazy">
-          <div class="gallery-caption">MEZAR <span>Spore Bloats</span></div>
-        </div>
-        <div class="gallery-item" data-category="weird">
-          <img src="images/game/rex-launch.jpg" alt="Rocket Rex on his launch tower at night" loading="lazy">
-          <div class="gallery-caption">LUNALAND <span>Rocket Rex, star of the sky show</span></div>
-        </div>
-        <div class="gallery-item" data-category="weird">
-          <img src="images/game/weird-dino.jpg" alt="A dinosaur looking up at the sky 18 billion years ago" loading="lazy">
-          <div class="gallery-caption">THE TIME PORTAL <span>Earth, a very long time ago</span></div>
-        </div>
-        <div class="gallery-item" data-category="worlds">
-          <img src="images/screenshots/09-bubble-city-coral-heights.png" alt="Talking to Derk in a Coral Heights apartment" loading="lazy">
-          <div class="gallery-caption">BUBBLE CITY <span>Coral Heights</span></div>
-        </div>
-        <div class="gallery-item" data-category="combat">
-          <img src="images/screenshots/06-alien-spearman-encounter.png" alt="An Alien Spearman with a shield in the rain" loading="lazy">
-          <div class="gallery-caption">FIRST CONTACT <span>Alien Spearman</span></div>
-        </div>
-        <div class="gallery-item" data-category="worlds">
-          <img src="images/game/arena-from-above.jpg" alt="Arena Prime from above" loading="lazy">
-          <div class="gallery-caption">ARENA PRIME <span>From the air</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WHERE TO PLAY -->
-    <section class="section-padding wrap" id="where-to-play">
-      <div class="section-header">
-        <div>
-          <p class="eyebrow">05 / PLAY &amp; FOLLOW</p>
-          <h2>GET IN<br><em>EARLY.</em></h2>
-        </div>
-        <p>Follow the devlog on itch.io for patch notes and playtest drops. Steam and Google Play are on the way.</p>
-      </div>
-
-      <div class="platform-grid">
-        <article class="platform-card active">
-          <div>
-            <div class="platform-header">
-              <span class="platform-icon">📝</span>
-              <span class="platform-status live">DEVLOG ACTIVE</span>
-            </div>
-            <div class="platform-body">
-              <h3>itch.io</h3>
-              <p>Devlogs, patch notes, behind-the-scenes, and first word when public test builds go live.</p>
-            </div>
-          </div>
-          <a class="btn btn-primary" style="width: 100%;" href="https://blork-studios.itch.io/art-of-war-setting-sun" target="_blank" rel="noopener">FOLLOW ON ITCH.IO ↗</a>
-        </article>
-        <article class="platform-card disabled">
-          <div>
-            <div class="platform-header">
-              <span class="platform-icon">⚙️</span>
-              <span class="platform-status soon">COMING SOON</span>
-            </div>
-            <div class="platform-body">
-              <h3>Steam</h3>
-              <p>Desktop release with achievements and cloud saves. Store page in preparation.</p>
-            </div>
-          </div>
-          <span class="btn btn-disabled" style="width: 100%;">WISHLIST ON STEAM (SOON)</span>
-        </article>
-        <article class="platform-card disabled">
-          <div>
-            <div class="platform-header">
-              <span class="platform-icon">📱</span>
-              <span class="platform-status soon">COMING SOON</span>
-            </div>
-            <div class="platform-body">
-              <h3>Google Play</h3>
-              <p>Built for touch from day one, with a full phone HUD. Coming to Android.</p>
-            </div>
-          </div>
-          <span class="btn btn-disabled" style="width: 100%;">GOOGLE PLAY (SOON)</span>
-        </article>
-      </div>
-    </section>
-
-    <!-- STUDIO -->
-    <section class="manifesto-section section-padding" id="studio">
-      <div class="wrap manifesto-inner">
-        <div class="mascot-container">
-          <div class="mascot-glow"></div>
-          <img src="images/blork-logo.png" alt="Blork Studios octopus mascot">
-        </div>
-        <div class="manifesto-text">
-          <p class="eyebrow">THE STUDIO</p>
-          <h2>BLORK STUDIOS.<br><em>WE MAKE WEIRD WORLDS.</em></h2>
-          <p>
-            Blork Studios is a one-person indie studio run by <strong>Philip Gonzales</strong>.
-            Art of War started in high school, drawn by Phil and his buddy Caleb in the margins of class notebooks: the logo, the Masters, the guns, the bugs, the planets.
-            Blork is turning every page of it into a real game.
-          </p>
-          <p>
-            No checklists and no corporate templates. Just big, strange sci-fi with heart, humour and a little bit of random b******t.
-          </p>
-          <a class="btn btn-secondary" href="about.html">MORE ABOUT THE STUDIO →</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section-padding wrap" id="contact">
-      <div class="contact-card-wrap">
-        <div class="contact-main-card">
-          <p class="eyebrow">PRESS, CREATORS &amp; EVERYONE ELSE</p>
-          <h2>SEND A TRANSMISSION</h2>
-          <p style="color: var(--text-muted); margin: 12px 0 20px; line-height: 1.8;">
-            Press kit, review access, streaming, or you just want to talk about alien creatures. Tap to copy the address.
-          </p>
-          <a class="email-pill" href="mailto:blorkstudios@gmail.com" data-copy="blorkstudios@gmail.com" title="Click to copy email">
-            <strong>blorkstudios@gmail.com</strong>
-            <span>COPY / SEND ↗</span>
-          </a>
-        </div>
-        <div class="contact-sidebar">
-          <div class="sidebar-box">
-            <h4>Follow the broadcasts</h4>
-            <p>Devlogs, screenshot drops and build updates:</p>
-            <div class="social-link-list">
-              <a class="social-link-item" href="https://x.com/blork" target="_blank" rel="noopener"><span>X / Twitter</span><span>@blork ↗</span></a>
-              <a class="social-link-item" href="https://www.facebook.com/people/Blork-Studio" target="_blank" rel="noopener"><span>Facebook</span><span>Blork Studio ↗</span></a>
-              <a class="social-link-item" href="https://www.linkedin.com/in/philip-gonzale" target="_blank" rel="noopener"><span>LinkedIn</span><span>Philip Gonzales ↗</span></a>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   </main>
 
-  <!-- Lightbox -->
-  <div class="lightbox" hidden aria-modal="true" role="dialog">
-    <button class="lightbox-btn lightbox-close" aria-label="Close image">✕</button>
-    <button class="lightbox-btn lightbox-prev" aria-label="Previous image">‹</button>
-    <button class="lightbox-btn lightbox-next" aria-label="Next image">›</button>
-    <div class="lightbox-content">
-      <img src="" alt="">
-      <div class="lightbox-meta">
-        <span class="lightbox-caption-text"></span>
-        <span class="lightbox-counter"></span>
-      </div>
-    </div>
-  </div>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="wrap footer-main">
-      <div class="footer-bio">
-        <a class="identity" href="index.html">
-          <img src="images/blork-logo.png" alt="Blork Studios">
-          <div class="identity-text">
-            <span>BLORK</span>
-            <small>STUDIOS</small>
-          </div>
-        </a>
-        <p>Independent games. Unusual worlds.<br>Made with a little bit of random b******t.</p>
-      </div>
-      <div class="footer-column">
-        <h5>The Game</h5>
-        <ul>
-          <li><a href="#what-you-do">What you do</a></li>
-          <li><a href="#worlds">The worlds</a></li>
-          <li><a href="#screenshots">Screenshots</a></li>
-          <li><a href="games/art-of-war.html">Game page</a></li>
-        </ul>
-      </div>
-      <div class="footer-column">
-        <h5>Connect</h5>
-        <ul>
-          <li><a href="https://blork-studios.itch.io/art-of-war-setting-sun" target="_blank" rel="noopener">itch.io ↗</a></li>
-          <li><a href="https://x.com/blork" target="_blank" rel="noopener">X / Twitter ↗</a></li>
-          <li><a href="https://www.facebook.com/people/Blork-Studio" target="_blank" rel="noopener">Facebook ↗</a></li>
-          <li><a href="mailto:blorkstudios@gmail.com">blorkstudios@gmail.com ↗</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="wrap footer-bottom">
-      <span>© <span data-year></span> Blork Studios. All rights reserved.</span>
-      <div class="footer-bottom-links">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
-      </div>
-    </div>
+  <footer>
+    <span>© Blork Studios</span>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
   </footer>
 </body>
 </html>
